@@ -72,6 +72,10 @@ https://movies-explorer-1cga.netlify.app
 
 https://github.com/chaudharysatyandrakumar-boop/Movies-Explorer
 
+## Video Presentation Link
+https://drive.google.com/file/d/1xyFVVF7Oe1oArJQ9bgHau1XxpPgPcZYK/view?usp=sharing
+
+
 ## What I Learned
 
 While working on this project, I learned how to connect a website to a live API and retrieve information using JavaScript. I also got more practice with asynchronous requests, handling API responses, updating webpage content dynamically, and using event listeners.
@@ -82,4 +86,14 @@ Overall, this project gave me a better understanding of how interactive websites
 
 ## My Self-Assessment
 
-I believe I have successfully completed the main goals of this project. The website uses
+## My Self-Assessment
+
+I believe I have successfully completed the main requirements of this project. I created a working movie discovery website that uses the OMDb REST API to retrieve live information about movies, TV series, and episodes.
+
+Users can search for different titles, view movie posters and detailed information, and filter search results by content type.
+
+During this project, I improved my skills in HTML, CSS, and JavaScript. I also learned how to use AJAX and the Fetch API to retrieve data without refreshing a webpage. One of the challenges I faced was connecting the API correctly and setting up the API key securely using Netlify environment variables. I managed to solve these issues and successfully deployed my website.
+
+I also gained experience using GitHub to manage my project files and Netlify to publish the website.
+
+Overall, I am happy with the result because I was able to build a functional and responsive website while learning practical web development skills. I would like to improve it further by adding more features in the future.
